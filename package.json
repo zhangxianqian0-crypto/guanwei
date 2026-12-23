@@ -1,0 +1,26 @@
+{
+  "name": "guanwei-agent-eval",
+  "version": "1.0.0",
+  "description": "观微 · Agent 评测平台：从需求文档到上线门禁的全流程 Agent 评测",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "@opentelemetry/api": "1.10.0",
+    "promptfoo": "0.128.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhangxianqian0-crypto/guanwei.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zhangxianqian0-crypto/guanwei/issues"
+  },
+  "homepage": "https://github.com/zhangxianqian0-crypto/guanwei#readme"
+}

@@ -1,0 +1,56 @@
+/* 观微 · 主题变量。素白工作台：白画布、浅灰侧栏、近黑墨色；颜色只用在需要注意的地方。 */
+:root {
+  color-scheme: light;
+  --primary: #111113;
+  --primary-foreground: #ffffff;
+
+  --zh-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", "Noto Sans SC", system-ui, sans-serif;
+  --zh-display: var(--zh-sans);
+  --zh-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  --zh-canvas: #ffffff;
+  --zh-rail: #f9f9fa;
+  --zh-surface: #ffffff;
+  --zh-surface-tint: #f5f5f6;
+  --zh-code: #f4f4f5;
+  --zh-glass: rgba(255, 255, 255, 0.9);
+
+  --zh-ink: #111113;
+  --zh-ink-soft: rgba(17, 17, 19, 0.82);
+  --zh-muted: rgba(17, 17, 19, 0.55);
+  --zh-faint: rgba(17, 17, 19, 0.42);
+  --zh-tab-ink: rgba(17, 17, 19, 0.82);
+
+  --zh-wash: rgba(17, 17, 19, 0.045);
+  --zh-wash-strong: rgba(17, 17, 19, 0.08);
+  --zh-hair: rgba(17, 17, 19, 0.08);
+  --zh-edge: rgba(17, 17, 19, 0.11);
+  --zh-edge-strong: rgba(17, 17, 19, 0.18);
+  --zh-selection: rgba(37, 99, 235, 0.14);
+
+  --zh-focus-blue: #2563eb;
+  --zh-ok: #16794a;
+  --zh-ok-tint: rgba(22, 121, 74, 0.1);
+  --zh-warn: #9a6000;
+  --zh-warn-tint: rgba(154, 96, 0, 0.1);
+  --zh-bad: #cf3d31;
+  --zh-bad-tint: rgba(207, 61, 49, 0.09);
+  --zh-info-tint: rgba(37, 99, 235, 0.09);
+
+  --zh-topbar-h: 52px;
+  --zh-r-xs: 6px;
+  --zh-r-sm: 8px;
+  --zh-r-ctl: 10px;
+  --zh-r-tile: 12px;
+  --zh-r-menu: 14px;
+  --zh-r-card: 16px;
+
+  --zh-shadow-ring: 0 0 0 1px rgba(17, 17, 19, 0.07), 0 1px 2px rgba(17, 17, 19, 0.05);
+  --zh-shadow-tile: 0 0 0 1px rgba(17, 17, 19, 0.07), 0 1px 3px rgba(17, 17, 19, 0.06);
+  --zh-shadow-float: 0 0 0 1px rgba(17, 17, 19, 0.07), 0 8px 24px rgba(17, 17, 19, 0.1), 0 2px 6px rgba(17, 17, 19, 0.06);
+  --zh-shadow-focus: 0 0 0 1px var(--zh-focus-blue), 0 0 0 3px rgba(37, 99, 235, 0.22);
+
+  --zh-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --zh-dur-fast: 80ms;
+  --zh-dur-panel: 150ms;
+}
