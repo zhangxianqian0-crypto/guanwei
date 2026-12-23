@@ -9,7 +9,7 @@
   },
   "scripts": {
     "start": "node server.cjs",
-    "test": "node --test test/"
+    "test": "node --test \"test/*.test.cjs\""
   },
   "dependencies": {
     "@opentelemetry/api": "1.10.0",
